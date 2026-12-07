@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Skills</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) -->
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+    <h1 class="reveal">Skills</h1>
+    <p class="sub reveal"></p>
+
+    <!-- SKILL BAR: change the name and --level (0%–100%). The names and numbers below are EXAMPLES: replace them.
+         Copy a <p> + <div class="bar"> pair to add a skill -->
+        <!-- SCIENTIFIC SKILLS (small buttons) and PERSONAL SKILLS. Each <span> is one button -->
+    <section class="grid">
+      <div class="card reveal">
+        <h3><i class="fa-solid fa-atom"></i>Scientific skills</h3>   <!-- ICON -->
+        <div class="tags">
+          <span>Computational chemistry (DFT)</span>
+          <span>Laboratory techniques</span>
+          <span>Scientific writing</span>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3><i class="fa-solid fa-comments"></i>Personal skills</h3>
+        <div class="tags">
+          <span>Teaching</span>
+          <span>Communication</span>
+          <span>Problem solving</span>
+          <span>Critical Thinking </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE AND TOOLS: square boxes. Copy one <div class="mini"> to add a tool -->
+        <!-- SOFTWARE AND TOOLS: square boxes with the real logo. Copy one <div class="mini"> to add a tool -->
+    <!-- SOFTWARE AND TOOLS: same logo frame for each. Copy one <div class="mini"> to add a tool -->
+    <section id="tools">
+      <h2 class="reveal"><i class="fa-solid fa-laptop-code"></i>Software and tools</h2>
+      <div class="minis tools reveal">
+        <div class="mini">
+          <div class="tool-logo"><img src="assets/icons/gaussian.png" alt="Gaussian logo"></div>
+          <h3>Gaussian</h3>
+          <p>Quantum chemistry calculations for DFT.</p>
+        </div>
+        <div class="mini">
+          <div class="tool-logo"><img src="assets/icons/DS.png" alt="Discovery Studio logo"></div>
+          <h3>Discovery Studio</h3>
+          <p>Molecular modelling and visualisation.</p>
+        </div>
+        <div class="mini" data-home>
+          <div class="tool-logo"><img src="assets/icons/castep.png" alt="CASTEP logo"></div>
+          <h3>CASTEP</h3>
+          <p>Ab initio electronic structure calculations.</p>
+        </div>
+        <div class="mini" data-home>
+          <div class="tool-logo"><img src="assets/icons/material.png" alt="Material Studio logo"></div>
+          <h3>Material Studio</h3>
+          <p>Atomistic modelling of crystals and DFT-based property simulations.</p>
+        </div>
+        <div class="mini">
+          <div class="tool-logo"><img src="assets/icons/msoffice.png" alt="Microsoft Office logo"></div>
+          <h3>Microsoft Office</h3>
+          <p>Reports, spreadsheets and presentations.</p>
+        </div>
+        <div class="mini">
+          <div class="tool-logo"><img src="assets/icons/pymol.png" alt="PyMOL logo"></div>
+          <h3>PyMOL</h3>
+          <p>Viewing and analysing molecular structures.</p>
+        </div>
+        <div class="mini" data-home>
+          <div class="tool-logo"><img src="assets/icons/python.png" alt="Python logo"></div>
+          <h3>Python</h3>
+          <p>Scripting and data analysis.</p>
+        </div>
+        <div class="mini">
+          <div class="tool-logo"><img src="assets/icons/Rlogo.png" alt="R logo"></div>
+          <h3>R</h3>
+          <p>Statistical analysis and plotting.</p>
+        </div>
+      </div>
+    </section>  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>

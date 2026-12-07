@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Academics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+    
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="page">
+    <h1 class="reveal">Academics</h1>
+    <p class="sub reveal">Education, results and achievements.</p>
+
+    <!-- TIMELINE: copy one <div class="item"> to add a stage. ICON: change fa-… to any name from fontawesome.com/icons -->
+    <section class="timeline">
+      <div class="item reveal">
+        <span class="date">2023 – Present</span>
+        <h3><i class="fa-solid fa-flask"></i>B.Sc. in Chemistry</h3>
+        <a class="link" href="https://cu.ac.bd" target="_blank" rel="noopener noreferrer">
+          <p>University of Chittagong · 4th year· CGPA 3.40</p>
+        </a>
+      </div>
+      <div class="item reveal">
+        <span class="date">2020 – 2022</span>
+        <h3><i class="fa-solid fa-book-open"></i>Higher Secondary Certificate (HSC)</h3>
+        <a class="link" href="https://cmsc.edu.bd" target="_blank" rel="noopener noreferrer">
+          <p>Chattogram Government Model School and College· GPA 5.00</p>
+        </a>
+      </div>
+      <div class="item reveal">
+        <span class="date">2020</span>
+        <h3><i class="fa-solid fa-school"></i>Secondary School Certificate (SSC)</h3>
+        <a class="link" href="https://fmmhs.edu.bd" target="_blank" rel="noopener noreferrer">
+          <p>Fatehabad Model Multilateral High School· GPA 5.00</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS AND AWARDS: one tap opens the PDF in the panel below -->
+         <!-- CERTIFICATIONS AND AWARDS: data-img = image file, data-title = name shown in the viewer -->
+    <section id="certs">
+      <h2 class="reveal"><i class="fa-solid fa-certificate"></i>Certifications</h2>
+      <div class="certs reveal">
+        <button class="cert-box" data-img="assets/images/course.jpg" data-title="Certificate of Completion">
+          <img src="assets/images/course.jpg" alt="Certificate name">
+          <span class="cert-title"><i class="fa-solid fa-certificate"></i>Certificate of Completion</span>
+        </button>
+
+        <button class="cert-box gap-within" data-img="assets/images/internship.jpg" data-title="Internship Certificate">
+          <img src="assets/images/internship.jpg" alt="Internship Certificate">
+          <span class="cert-title"><i class="fa-solid fa-certificate"></i>Internship Certificate</span>
+        </button>
+        <!-- copy a whole <button class="cert-box"> ... </button> to add another certificate -->
+      </div>
+
+      
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- full-screen image viewer: hidden until a box is tapped -->
+  <div class="viewer" id="viewer" hidden>
+    <button class="viewer-close" id="viewer-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <p class="viewer-title" id="viewer-title"></p>
+    <img id="viewer-img" alt="" draggable="false">
+  </div>
+
+  <script>
+    (function () {
+      const viewer = document.getElementById("viewer");
+      const img = document.getElementById("viewer-img");
+      const title = document.getElementById("viewer-title");
+
+      const close = () => { viewer.hidden = true; img.removeAttribute("src"); };
+
+      document.querySelectorAll(".cert-box").forEach(box => {
+        box.addEventListener("click", () => {
+          img.src = box.dataset.img;
+          img.alt = box.dataset.title;
+          title.textContent = box.dataset.title;
+          viewer.hidden = false;
+        });
+      });
+
+      document.getElementById("viewer-close").addEventListener("click", close);
+      viewer.addEventListener("click", e => { if (e.target === viewer) close(); });
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && !viewer.hidden) close(); });
+
+      // no right-click menu or drag-to-save on the viewer image
+      img.addEventListener("contextmenu", e => e.preventDefault());
+      img.addEventListener("dragstart", e => e.preventDefault());
+    })();
+  </script>
+  </body>
+</html>

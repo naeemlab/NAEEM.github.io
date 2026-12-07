@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Presentations</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) -->
+    
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+    <h1 class="reveal">Presentations</h1>
+    <p class="sub reveal">Talks, posters and seminars.</p>
+
+    <!-- To embed YouTube instead of a local video, replace a <video> line with:
+         <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+    <section class hidden="grid">
+      <div class="card reveal">
+        <video controls src="assets/videos/talk1.mp4"></video>   <!-- VIDEO -->
+        <h3>Talk title</h3><p>Event · date</p>
+      </div>
+      <div class="card reveal">
+        <img src="assets/images/poster1.jpg" alt="Poster">   <!-- IMAGE: poster or slide -->
+        <h3>Poster title</h3><p>Event · date</p>
+        <a class="btn" href="assets/files/poster1.pdf">View slides</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>

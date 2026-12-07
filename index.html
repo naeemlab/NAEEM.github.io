@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) -->
+    
+</head>
+<body>
+
+</div>
+
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+    <!-- HERO (top section). Photo is on the RIGHT. For the LEFT write: class="split hero image-left" -->
+    <section class="split hero">
+      <div class="reveal">
+        <h1>Mohammad Naimul Islam</h1>   <!-- your name -->
+        <h2> <span id="typed" data-words="Chemistry Student,Computational Chemist,Future Researcher"></span></h2>   <!-- typing words, separated by commas -->
+        <p class="sub">Hi, I'm Naeem! A Chemistry Undergaduate at the University of Chittagong, currently in my fourth years. I'm naturally curious about how things work especially materials, theier unique properties, and the science behind them. I love exploring new ideas, learning through research, and finding answers to interesting scientinfic questions. </p>
+        <a href="about.html" class="btn">About Me</a>
+        <a href="contact.html" class="btn ghost">Contact Me</a>   <!-- save your CV PDF in assets/files/ -->
+      </div>
+      <div class="photo reveal">
+        <!-- IMAGE: save your photo as assets/images/profile.jpg (or change the file name here) -->
+        <img src="assets/images/profile2.jpg" alt="Photo of me">
+      </div>
+    </section>
+
+    
+    <!-- FEATURED PROJECTS: small boxes. Copy a whole <a class="mini"> to add one -->
+    <section hidden>
+      <h2 class="reveal">Featured projects</h2>
+      <div class="minis reveal">
+        <a class="mini" href="#">   <!-- change # to the project link -->
+          <i class="fa-solid fa-flask"></i>   <!-- ICON -->
+          <h3>Project title</h3>
+          <p></p>
+        </a>
+        <a class="mini" href="#">
+          <i class="fa-solid fa-droplet"></i>
+          <h3>Second project</h3>
+          <p></p>
+        </a>
+      </div>
+      <div class="more"><a class="btn" href="projects.html">All projects</a></div>
+    </section>
+
+    <!-- PROGRAMS I KNOW: copy a whole <div class="mini"> to add one -->
+        <!-- PROGRAMS I KNOW: filled automatically with the tools marked data-home on the Skills page -->
+    <section>
+      <h2 class="reveal">Programs I know</h2>
+      <div class="minis tools reveal" id="home-tools"></div>
+      <div class="more"><a class="btn" href="skills.html#tools">See more</a></div>
+    </section>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>

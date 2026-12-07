@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Contact</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) 
+  --> 
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+        <h1 class="reveal">Contact</h1>
+    <p class="sub reveal">Let's connect.</p>
+
+    <!-- CONTACT CARDS: each card opens the link in a new tab. Edit the href or the text to change one -->
+    <section class="grid">
+      <a class="card reveal" href="https://mail.google.com/mail/?view=cm&fs=1&to=sapnan7207@gmail.com" target="_blank" rel="noopener">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Email</h3>
+        <p>sapnan7207@gmail.com</p>
+      </a>
+      <a class="card reveal" href="https://www.linkedin.com/in/mohammad-naimul-islam-042053454" target="_blank" rel="noopener">
+        <i class="fa-brands fa-linkedin"></i>
+        <h3>LinkedIn</h3>
+        <p>Mohammad Naimul Islam</p>
+      </a>
+      <a class="card reveal" href="https://github.com/naeemlab" target="_blank" rel="noopener">
+        <i class="fa-brands fa-github"></i>
+        <h3>GitHub</h3>
+        <p>@naeemlab</p>
+      </a>
+      <a class="card reveal" href="https://www.researchgate.net/profile/Mohammad-Naimul-Islam" target="_blank" rel="noopener">
+        <i class="fa-brands fa-researchgate"></i>
+        <h3>ResearchGate</h3>
+        <p>Mohammad Naimul Islam</p>
+      </a>
+      <a class="card reveal" href="https://orcid.org/0009-0004-9228-5492" target="_blank" rel="noopener">
+        <i class="fa-brands fa-orcid"></i>
+        <h3>ORCID</h3>
+        <p>0009-0004-9228-5492</p>
+      </a>
+    </section>
+
+    <!-- COPY EMAIL: works even when no mail app is installed -->
+    <section class="reveal">
+      <button class="btn" id="copy-email"><i class="fa-solid fa-copy"></i>Copy email address</button>
+      <p class="sub" id="copy-msg"></p>
+    </section>
+
+    <script>
+      (function () {
+        const btn = document.getElementById("copy-email");
+        const msg = document.getElementById("copy-msg");
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText("sapnan7207@gmail.com");
+            msg.textContent = "Copied!";
+          } catch (err) {
+            msg.textContent = "Could not copy. Please type: sapnan7207@gmail.com";
+          }
+          setTimeout(() => { msg.textContent = ""; }, 2000);
+        });
+      })();
+    </script>
+  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>

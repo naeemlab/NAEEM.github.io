@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | About</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>
+             <!-- connects the behaviour file (menu, dark/light, animations) -->
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+    <h1 class="reveal">About me</h1>
+    <p class="sub reveal">Materials are facinating.</p>
+
+    <!-- add "image-left" after "split" to put the photo on the left -->
+    <section class="split">
+      <div class="reveal">
+               <p>I am a fourth-year B.Sc. student in Chemistry at the University of Chittagong, Bangladesh, with an academic foundation in inorganic, physical, and materials chemistry.</p>
+               <p>I am particularly interested in understanding how the structure and synthesis of materials influence their properties and potential applications. My research interests include functional materials, especially solar cells and metal–organic frameworks (MOFs).</p>
+
+               <p>My long-term goal is to pursue research in physical and inorganic chemistry, exploring materials with promising properties and practical applications.</p>
+        <!-- ICON: change fa-… ; copy a <li> to add a line -->
+        <ul class="facts">
+          <li><i class="fa-solid fa-building-columns"></i>University of Chittagong</li>
+          <li><i class="fa-solid fa-flask"></i>B.Sc. in Chemistry</li>
+          <li><i class="fa-solid fa-location-dot"></i>Chottogram, Bangladesh</li>
+        </ul>
+      </div>
+      <div class="photo about-photo reveal">
+        <img src="assets/images/naeem.jpg" alt="Mohammad Naimul Islam">   <!-- IMAGE -->
+      </div>
+    </section>
+
+    <!-- VIDEO (optional): save intro.mp4 in assets/videos/. Delete this whole section if unused -->
+    <section hidden class="reveal">
+      <h2>Watch my introduction</h2>
+      <video controls src="assets/videos/intro.mp4"></video>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>

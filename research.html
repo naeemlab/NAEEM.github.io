@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Research</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) -->
+    
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+
+  <main class="page">
+    <h1 class="reveal">Research</h1>
+    <p class="sub reveal">Questions I am working on.</p>
+
+    <!-- FEATURED RESEARCH. Add "image-left" after "split" to swap sides -->
+    <section class ="split">
+      <div class="reveal">
+        <h2>Integrated computational investigation of the electronic structure and toxicological properties of metronidazole and its degradation products</h2>   <!-- edit or replace the title -->
+        <p>This study aims to investigate the electronic structure, chemical reactivity, and potential toxicological properties of metronidazole and its degradation products. The research employs density functional theory (DFT)-based calculations alongside computational toxicological assessments to evaluate their molecular properties and potential biological risks.</p>
+        <div class="tags"><span>DFT</span><span>Metronidazole</span><span>Degradation Products</span><span>Computational Toxicology</span></div>
+        
+      </div>
+      <button class="zoom-box reveal" data-img="assets/images/metronidazole.jpg" data-title="Research figure">
+        <img src="assets/images/metronidazole.jpg" alt="Research figure">   <!-- starts from the left side -->
+      </button>
+    </section>
+
+    
+    <!-- MORE INTERESTS: copy a card -->
+        <!-- RESEARCH INTERESTS: a simple bullet list inside a square box -->
+    <section>
+      <h2 class="reveal">Research interests</h2>
+      <div class="interest-box reveal">
+        <ul>
+          <li>Structure and properties of materials</li>
+          <li>Synthesis methods and how they shape a material</li>
+          <li>Changing properties for specific uses</li>
+          <li>Metal–organic frameworks (MOFs)</li>
+          <li>Materials for solar cells</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+    <!-- full-screen image viewer: hidden until the picture is tapped -->
+  <div class="viewer" id="viewer" hidden>
+    <button class="viewer-close" id="viewer-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <p class="viewer-title" id="viewer-title"></p>
+    <img id="viewer-img" alt="" draggable="false">
+  </div>
+
+  <script>
+    (function () {
+      const viewer = document.getElementById("viewer");
+      const img = document.getElementById("viewer-img");
+      const title = document.getElementById("viewer-title");
+      const close = () => { viewer.hidden = true; img.removeAttribute("src"); };
+
+      document.querySelectorAll(".zoom-box").forEach(box => {
+        box.addEventListener("click", () => {
+          img.src = box.dataset.img;
+          img.alt = box.dataset.title;
+          title.textContent = box.dataset.title;
+          viewer.hidden = false;
+        });
+      });
+
+      document.getElementById("viewer-close").addEventListener("click", close);
+      viewer.addEventListener("click", e => { if (e.target === viewer) close(); });
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && !viewer.hidden) close(); });
+      img.addEventListener("contextmenu", e => e.preventDefault());
+      img.addEventListener("dragstart", e => e.preventDefault());
+    })();
+  </script>
+</body>
+</html>

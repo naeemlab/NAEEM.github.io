@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naeem | Publications</title>   <!-- text on the browser tab -->
+  <link rel="stylesheet" href="style.css">   <!-- connects the design file -->
+  <script src="script.js"></script>           <!-- connects the behaviour file (menu, dark/light, animations) -->
+</head>
+<body>
+  <header id="site-header"></header>   <!-- the top bar is built here by script.js: keep this line -->
+    <script src="robots.js" defer></script>
+
+  <main class="page">
+    <h1 class="reveal">Publications</h1>
+    <p class="sub reveal">Papers, preprints and reports.</p>
+
+    <!-- PUBLICATION: copy a whole block for each paper -->
+    <section class="stack">
+      <div class="card reveal">
+        <span class="date">Year · Type (journal article, preprint…)</span>
+        <h3>Title of the paper</h3>
+        <p>Author A, <b>Naeem</b>, Author C. <i>Journal name</i>, volume, pages.</p>
+        <a class="btn" href="#"><i class="fa-solid fa-link"></i>DOI / PDF</a>   <!-- change # to the link -->
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>   <!-- footer text comes from script.js: keep this line -->
+</body>
+</html>
